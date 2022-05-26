@@ -1,5 +1,26 @@
 Welcome to the spring-batch-day2 wiki!
 
+테스트DB 만들기:
+
+```
+docker run -d \
+        --name postgres1 \
+        -p 15432:5432 \
+        -e POSTGRES_DB=db1 \
+        -e POSTGRES_USER=user1 \
+        -e POSTGRES_PASSWORD=password1 \
+        postgres
+
+docker run -d \
+        --name postgres2 \
+        -p 25432:5432 \
+        -e POSTGRES_DB=db2 \
+        -e POSTGRES_USER=user2 \
+        -e POSTGRES_PASSWORD=password2 \
+        postgres
+```
+
+
 ## ***참고자료***
 ### ***MyBatis 연동 관련***
 [***[Blog] Spring Batch + MyBatis 연결방법***](https://wrallee.tistory.com/19)
