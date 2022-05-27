@@ -20,6 +20,7 @@ docker run -d \
         -e POSTGRES_PASSWORD=password1 \
         postgres
 
+
 docker run -d \
         --name postgres-db2 \
         -p 25432:5432 \
