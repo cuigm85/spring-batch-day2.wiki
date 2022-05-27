@@ -4,7 +4,16 @@ Welcome to the spring-batch-day2 wiki!
 
 ```
 docker run -d \
-        --name postgres1 \
+        --name postgres-job-repo \
+        -p 5432:5432 \
+        -e POSTGRES_DB=db \
+        -e POSTGRES_USER=user \
+        -e POSTGRES_PASSWORD=password \
+        postgres
+
+
+docker run -d \
+        --name postgres-db1 \
         -p 15432:5432 \
         -e POSTGRES_DB=db1 \
         -e POSTGRES_USER=user1 \
@@ -12,7 +21,7 @@ docker run -d \
         postgres
 
 docker run -d \
-        --name postgres2 \
+        --name postgres-db2 \
         -p 25432:5432 \
         -e POSTGRES_DB=db2 \
         -e POSTGRES_USER=user2 \
